@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml/badge.svg)](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml)
 
-![Arcade Pong](screenshot.jpg)
+![Arcade Pong](arcade_screenshot.png)
 
 Classic Pong for one or two local players, built with Python's standard
 `turtle` module. The first player to reach **7 points** wins. The project keeps
