@@ -2,14 +2,14 @@
 
 [![tests](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml/badge.svg)](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml)
 
-![Arcade Pong](https://github.com/bob-harris/arcade-pong/blob/main/arcade_creenshot.png)
+![Arcade Pong](arcade_creenshot.png)
 
 Classic Pong for one or two local players, built with Python's standard
 `turtle` module. The first player to reach **7 points** wins. The project keeps
 the game rules separate from the graphics so the logic can be tested without
 opening a window.
 
-**Documentación en español:** [EXPLICACION.md](EXPLICACION.md) · [PDF](EXPLICACION.pdf) · [Guion de exposición](GUION.md) · [PDF](GUION.pdf)
+**Technical explanation:** [EXPLANATION.md](EXPLANATION.md)
 
 ## Run it
 
@@ -58,12 +58,8 @@ arcade_pong/
 ├── storage.py          # validated JSON record with atomic writes
 ├── test_game_logic.py  # pytest suite for the logic and storage
 ├── test_ai.py          # pytest suite for the CPU opponent
-├── EXPLICACION.md      # Spanish technical explanation for the portfolio
-├── EXPLICACION.pdf     # printable version of the explanation
-├── GUION.md            # two-minute presentation script
-├── GUION.pdf           # printable presentation script
-├── screenshot.jpg      # screenshot of the game
-├── pyproject.toml
+├── EXPLANATION.md      # technical explanation of the project
+├── arcade_creenshot.png  # game screenshot
 ├── requirements.txt
 └── .github/workflows/tests.yml
 ```
