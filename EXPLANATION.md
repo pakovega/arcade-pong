@@ -2,8 +2,8 @@
 
 ![Game screenshot](arcade_creenshot.png)
 
-**Repository:** https://github.com/bob-harris/arcade-pong  
-**Author:** franciscovega  
+**Repository:** https://github.com/pakovega/arcade-pong  
+**Author:** Pako Vega  
 **Language:** Python 3.10+  
 **Runtime dependencies:** none (standard library only)  
 **Tests:** pytest + GitHub Actions

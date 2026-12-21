@@ -1,6 +1,6 @@
 # Arcade Pong
 
-[![tests](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml/badge.svg)](https://github.com/bob-harris/arcade-pong/actions/workflows/tests.yml)
+[![tests](https://github.com/pakovega/arcade-pong/actions/workflows/tests.yml/badge.svg)](https://github.com/pakovega/arcade-pong/actions/workflows/tests.yml)
 
 ![Arcade Pong](arcade_creenshot.png)
 
